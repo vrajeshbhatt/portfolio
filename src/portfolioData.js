@@ -9,8 +9,8 @@ export const portfolioData = {
   personalInfo: {
     name: "Vrajesh Bhatt",
     role: "AI Engineer",
-    tagline: "Architecting and deploying production-grade LLM applications, agentic workflows, and real-time voice automation systems.",
-    location: "Toronto, ON, Canada",
+    tagline: "Building LLM applications, agentic workflows, and real-time voice automation systems, with a background in data analytics.",
+    location: "Waterloo, ON, Canada",
     email: "vrajesh.bhatt@outlook.com",
     availability: "Open to Relocate",
     image: "profile.jpg",
@@ -25,7 +25,7 @@ export const portfolioData = {
   
   about: {
     title: "About Me",
-    description: "I am an AI Engineer with 2+ years of experience architecting and deploying production-grade LLM applications, agentic workflows, and real-time voice automation systems. I specialize in stateful multi-agent pipelines, RAG systems, and constrained tool-calling architectures that bridge unstructured conversational data with rigid enterprise POS and CRM business logic. With a strong track record as a technical liaison between product teams and enterprise clients, I translate complex business requirements into high-reliability AI solutions. I thrive in fast-paced, client-facing environments that demand a bias for action, iterative delivery, and measurable outcomes."
+    description: "I am an AI Engineer and data analyst with about 2.5 years of experience across analytics, automation, and applied AI. I have built a voice AI agent that takes restaurant orders into a POS system in real time, agentic workflows on the Claude API, Flask ML APIs, and Python, SQL, and Power BI dashboards and pipelines. I currently work client-facing in healthcare operations at CarePartners, explaining technical trade-offs to non-specialists in plain language."
   },
 
   skills: [
@@ -42,7 +42,7 @@ export const portfolioData = {
     {
       category: "Engineering & Cloud",
       icon: "Server",
-      items: ["Python", "TypeScript", "Node.js", "Express.js", "Next.js 16", "Flask", "RESTful APIs", "Docker", "Vercel", "Render", "AWS (EC2, S3)", "GCP", "n8n Orchestration"]
+      items: ["Python", "TypeScript", "Node.js", "Express.js", "Next.js 16", "Flask", "RESTful APIs", "Docker", "Vercel", "Render", "GCP", "n8n Orchestration"]
     },
     {
       category: "Data & Infrastructure",
@@ -53,13 +53,25 @@ export const portfolioData = {
 
   experience: [
     {
+      id: 0,
+      role: "Team Coordinator, PS Department",
+      company: "CarePartners",
+      location: "Waterloo, ON",
+      period: "Jul 2026 - Present",
+      description: [
+        "Coordinate daily schedules and administrative work for personal support staff in a home healthcare setting.",
+        "Maintain accurate records and documentation, handle data entry and updates in internal systems, and communicate with staff and clients by phone and email.",
+        "Support day-to-day operations in a fast-paced healthcare environment."
+      ]
+    },
+    {
       id: 1,
       role: "AI Automation Engineer — Forward-Deployed",
       company: "Genie AI",
       location: "Remote",
-      period: "Jan 2026 - Present",
+      period: "Jan 2026 - May 2026",
       description: [
-        "Serve as the primary technical liaison between product teams and enterprise client-side SMEs, scoping objectives and deploying custom AI-driven feature enhancements.",
+        "Serve as the primary technical liaison between product teams and client-side SMEs, scoping objectives and deploying custom AI-driven feature enhancements.",
         "Design and deploy proprietary automation software using Python, Selenium, and modular data architectures, translating complex workflows into scalable code.",
         "Integrate LLMs and generative AI capabilities into live automation pipelines, engineering robust error-handling and decision logic.",
         "Drive fast prototyping cycles to build and validate proof-of-concept iterations, accelerating time-to-production."
@@ -70,11 +82,11 @@ export const portfolioData = {
       role: "AI Developer - Systems & Agentic Engineering",
       company: "SmartReview",
       location: "Remote",
-      period: "Dec 2025 - Present",
+      period: "Dec 2025 - May 2026",
       description: [
         "Architect and ship production-ready AI agents handling complex customer queries, reservations, and order management by bridging natural language with POS/CRM systems.",
-        "Design constrained tool-calling architectures using JSON schemas and enums, eliminating LLM hallucinations and ensuring 100% data integrity.",
-        "Engineer direct pipeline connections to enterprise interfaces, translating unstructured conversational streams into deterministic payloads."
+        "Design constrained tool-calling architectures using JSON schemas and enums, reducing invalid outputs and keeping order data structured.",
+        "Engineer direct pipeline connections to POS interfaces, translating unstructured conversational streams into deterministic payloads."
       ]
     },
     {
@@ -120,10 +132,10 @@ export const portfolioData = {
       id: 1,
       title: "Voice AI Agent",
       category: "Voice AI & Conversational",
-      description: "Architected an asynchronous middleware proxy normalizing erratic voice-conversational payloads into validated schemas aligned with third-party POS API endpoints (Square, Toast, Clover). Optimized hot-path latency via an Anti-Corruption Layer (ACL) and deterministic webhook router; implemented multi-tenant RLS policies and OAuth token-refresh workers ensuring 100% uptime.",
+      description: "Architected an asynchronous middleware proxy normalizing erratic voice-conversational payloads into validated schemas aligned with third-party POS API endpoints (Square, Toast, Clover). Optimized hot-path latency via an Anti-Corruption Layer (ACL) and deterministic webhook router; implemented multi-tenant RLS policies and OAuth token-refresh workers with retry handling for failed webhooks.",
       techStack: ["TypeScript", "Next.js 16", "Supabase", "Retell AI", "Zod", "Webhooks", "Vercel", "Render"],
       links: {
-        demo: "#",
+        demo: "https://huggingface.co/spaces/vrajeshbhatt/Automated-Ticket-Management-System",
         repo: "https://github.com/vrajeshbhatt"
       }
     },
@@ -131,8 +143,8 @@ export const portfolioData = {
       id: 2,
       title: "Automated Ticket Triage & CI/CD Deployment Pipeline",
       category: "AI & Cloud",
-      description: "Built and trained an NLP text classification model using TensorFlow and Keras to predict incoming support ticket categories and priorities, optimizing operational triage workflows. Designed Python and Pandas ETL pipelines to clean unstructured text data, extract feature weights, and vectorize text using embedding techniques. Containerized production inference models with Docker and built a fully automated CI/CD deployment pipeline via GitHub Actions to AWS EC2.",
-      techStack: ["Python", "TensorFlow", "Docker", "GitHub Actions", "Flask", "AWS EC2", "Pandas", "ETL"],
+      description: "Built and trained an NLP text classification model using TensorFlow and Keras to predict incoming support ticket categories and priorities, optimizing operational triage workflows. Designed Python and Pandas ETL pipelines to clean unstructured text data, extract feature weights, and vectorize text using embedding techniques. Containerized the model with Docker for deployment.",
+      techStack: ["Python", "TensorFlow", "Docker", "GitHub Actions", "Flask", "Pandas", "ETL"],
       links: {
         demo: "#",
         repo: "https://github.com/vrajeshbhatt"
@@ -142,7 +154,7 @@ export const portfolioData = {
       id: 3,
       title: "LangGraph Multi-Agent Orchestration System",
       category: "AI Agents (In Dev)",
-      description: "Building stateful multi-agent pipelines using LangGraph and CrewAI to coordinate specialized AI sub-agents with persistent memory, dynamic task routing, and conditional branching logic. Integrating RAG-based retrieval and tool-use capabilities to enable agents to autonomously resolve complex, multi-step enterprise queries using live vector knowledge bases.",
+      description: "Building stateful multi-agent pipelines using LangGraph and CrewAI to coordinate specialized AI sub-agents with persistent memory, dynamic task routing, and conditional branching logic. Integrating RAG-based retrieval and tool-use capabilities to enable agents to autonomously resolve complex, multi-step business queries using live vector knowledge bases.",
       techStack: ["LangGraph", "CrewAI", "RAG", "OpenAI API", "Supabase Vector"],
       links: {
         demo: "#",
