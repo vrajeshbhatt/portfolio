@@ -24,11 +24,11 @@ function answer(q) {
 }
 const prompts = ["What did you build with voice AI?", "Tell me about GENIE", "Show your projects", "Why hire you?"];
 const experience = [
-  ["Team Coordinator, PS Department", "CarePartners", "Waterloo · Jul 2026 – Present", "Schedules, records, and day-to-day operations for personal support staff in home healthcare."],
-  ["AI Automation Engineer", "GENIE AI", "Remote · Jan – May 2026", "Claude API agentic workflows for ALBIS. Maintenance overhead down about 25%."],
-  ["AI Developer", "SMARTREVIEW", "Remote · Dec 2025 – May 2026", "Voice agent taking phone orders into the POS in real time."],
-  ["Financial Data Analyst", "Moah Appliances", "Toronto", "Python, SQL, Power BI dashboards and pipelines. Employee of the Quarter."],
-  ["Python Backend Engineer", "Getactyv Physio", "Bengaluru · May 2021 – Mar 2022", "Flask ML APIs, SQL optimization, lower latency."],
+  ["Team Coordinator, PS Department", "CarePartners", "Waterloo · Jul 2026 – Present", "Coordinate daily schedules and administrative work for personal support staff, maintain accurate records and documentation, handle data entry and updates in internal systems, and communicate with staff and clients by phone and email in a fast-paced healthcare setting."],
+  ["AI Automation Engineer", "GENIE AI", "Remote · Jan – May 2026", "Built agentic AI workflows on the Claude API for the ALBIS Experience Platform. Designed workflow steps, prompts, API integrations, and failure logging and retries, reducing maintenance overhead by about 25%. Explained trade-offs to non-technical stakeholders in plain language."],
+  ["AI Developer", "SMARTREVIEW", "Remote · Dec 2025 – May 2026", "Built a voice AI agent that takes restaurant orders by phone and sends them into the POS system in real time, connecting speech, LLM, and POS APIs into one automated process with structured outputs and webhook handling."],
+  ["Financial Data Analyst", "Moah Appliances", "Toronto", "Built Python, SQL, and Power BI dashboards and ETL pipelines for operational and financial data, automating manual data transformation work. Recognized as Employee of the Quarter."],
+  ["Python Backend Engineer", "Getactyv Physio", "Bengaluru · May 2021 – Mar 2022", "Built Flask REST APIs to serve ML models, optimized SQL queries and backend processing pipelines, and reduced latency under load."],
 ];
 const projects = [
   ["Voice AI Agent", "Phone order → speech → LLM → POS, in real time.", "Voice AI · LLM APIs · Webhooks", ""],
@@ -138,6 +138,15 @@ export default function App() {
             {["Python", "SQL", "Power BI", "Claude API", "LLM Workflows", "Prompt Engineering", "REST APIs", "Flask", "Pandas", "TensorFlow", "Docker", "Git", "ETL", "n8n"].map((s) => <span key={s} className="rounded-full bg-white px-3 py-1 text-sm text-slate-700 ring-1 ring-slate-200">{s}</span>)}
           </div>
           <p className="mt-8 text-slate-600">Post-Graduate Certificate in AI & Data Science, Loyalist College. Bachelor of Engineering in Computer Engineering, PP Savani University.</p>
+        </section>
+        <section className="py-12">
+          <h2 className="font-mono text-xs uppercase tracking-widest text-orange-600">About</h2>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-600">I am an AI Engineer and data analyst based in Waterloo, Ontario. My work sits where messy real-world processes meet AI systems: phone orders that must land correctly in a POS, workflows that must fail safely and retry, dashboards people actually act on. I scope fuzzy problems into measurable work, build the system, and explain the trade-offs in plain language.</p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            {[["Scope", "Turn a fuzzy problem into a first measurable deliverable."], ["Build", "Python, LLM APIs, and automation with logging, retries, and structured outputs."], ["Explain", "Findings and trade-offs in plain language, for technical and non-technical readers."]].map(([t, d]) => (
+              <div key={t} className="rounded-2xl border border-slate-200 bg-white p-6"><h3 className="font-medium text-slate-900">{t}</h3><p className="mt-2 text-sm leading-relaxed text-slate-600">{d}</p></div>
+            ))}
+          </div>
         </section>
         <section id="contact" className="rounded-2xl bg-slate-900 p-8 text-white">
           <h2 className="text-2xl font-bold">Have a fuzzy problem?</h2>
